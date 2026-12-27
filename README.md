@@ -218,4 +218,4 @@ Bei `published: false` wird das Repo trotzdem geklont und validiert, aber `getPu
 ## Lizenz
 
 Quellcode der Website: MIT  
-Möbel-Dokumentation: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt)
+Möbel-Dokumentation: [CERN-OHL-W-2.0](https://ohwr.org/cern_ohl_w_v2.txt)
